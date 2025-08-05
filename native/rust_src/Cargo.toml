@@ -1,0 +1,11 @@
+[package]
+name = "rust_nif"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rust_nif"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustler = "0.32"
